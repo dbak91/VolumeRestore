@@ -8,7 +8,7 @@ The app is designed for a specific volume-state workflow without internet access
 
 ![V3.0 image](sceeen3.png)
 
-NOTE: 100% 'vibe' coded.
+NOTE: The actual C# is 'vibe' coded. What came from me was the design of watching media volume instead of notifications, finding Googles auto lower level to be 6 which took some heavy debugging. and the user rocker protection.
 
 ## Behavior
 
