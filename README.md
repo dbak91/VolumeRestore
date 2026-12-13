@@ -1,4 +1,5 @@
 # Volume Restore
+(See later for all solutions to this problem)
 
 Volume Restore is a small .NET MAUI Android app that watches the media volume (`%VOLM` equivalent) and restores a configured level when a trigger level is reached.
 
@@ -24,6 +25,31 @@ A direct media-volume change to `6` restores the level to `25`.
 
 The lower and higher pause levels are discrete rocker-protection events, not a range. Reaching either `5` or `7` starts or restarts the pause timer. Trigger events are ignored while the pause is active, allowing normal manual volume adjustment with the device buttons.
 
+## All solutions
+
+**Free & simple:**
+- This app. Dbak91/VolumeRestore
+
+**Free & involved:**
+- adb commands, either through pc or complicated self adb.
+
+Run the following commands:
+
+* `adb shell settings put global audio_safe_csd_next_warning 999999.0` (Sets the next CSD threshold to a level you will never reach).
+* `adb shell settings put global safe_media_volume_enabled 0` (Disables the legacy 20-hour volume warning).
+* `adb shell settings put global audio_safe_volume_state 3` (Tells the system you have already acknowledged and accepted all warnings).
+
+**Free but non dedicated:**
+- Some random Equaliser apps on Playstore have a volume lock facility. However this feature is not the main feature of the Alps and not always clearly advertised so you may be searching a a while.
+
+
+**Paid Apps(or sail:**
+- Tasker or MacroDroid. Can be configured to watch notifications and press undo, one of these has a simple plug in called "My Volume, My way"
+- Essentials (v18.2 not to be confused with all the bs ai apps on playstore). Can be configured to essentially do what my VolumeRestore does however this app is OTT for this one minor use case.
+
+**Other *potential* workarounds depending on location.**
+- Atleast for Bluetooth, in most locations you can change the connected Bluetooth device registered type on the fly in Android settings. However this does not fix usb/aux or certain earphones.
+- Keep volume at <80% and compensate on output at the loss of frequency quality. Obviously only an option if your output device has extra loud maximum.or manual volume  unlike most headphones.
 ## Sideload installation
 
 1. Copy the signed APK to the Android device.
