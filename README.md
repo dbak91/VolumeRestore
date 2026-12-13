@@ -40,7 +40,7 @@ Run the following commands:
 * `adb shell settings put global audio_safe_volume_state 3` (Tells the system you have already acknowledged and accepted all warnings).
 
 **Free but non dedicated:**
-- Some random Equaliser apps on Playstore have a volume lock facility. However this feature is not the main feature of the Alps and not always clearly advertised so you may be searching a a while.
+- Some random Equaliser apps on PlayStore have a volume lock facility. However this option is not the main feature of the Apps and not always clearly advertised so you may be searching for a while.
 
 
 **Paid Apps(or sail):**
