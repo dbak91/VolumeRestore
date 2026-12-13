@@ -43,7 +43,7 @@ Run the following commands:
 - Some random Equaliser apps on Playstore have a volume lock facility. However this feature is not the main feature of the Alps and not always clearly advertised so you may be searching a a while.
 
 
-**Paid Apps(or sail:**
+**Paid Apps(or sail):**
 - Tasker or MacroDroid. Can be configured to watch notifications and press undo, one of these has a simple plug in called "My Volume, My way"
 - Essentials (v18.2 not to be confused with all the bs ai apps on playstore). Can be configured to essentially do what my VolumeRestore does however this app is OTT for this one minor use case.
 
