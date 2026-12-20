@@ -11,8 +11,8 @@
 
 	<ApplicationTitle>Volume Restore</ApplicationTitle>
 	<ApplicationId>com.example.volumerestore</ApplicationId>
-	<ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
-	<ApplicationVersion>5</ApplicationVersion>
+	<ApplicationDisplayVersion>3.1</ApplicationDisplayVersion>
+	<ApplicationVersion>6</ApplicationVersion>
 
 	<SupportedOSPlatformVersion>24.0</SupportedOSPlatformVersion>
   </PropertyGroup>

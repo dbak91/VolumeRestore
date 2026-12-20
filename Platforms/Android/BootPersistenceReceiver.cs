@@ -4,11 +4,10 @@ using Android.OS;
 
 namespace VolumeRestore;
 
-[BroadcastReceiver(Enabled = true, Exported = true, DirectBootAware = true)]
+[BroadcastReceiver(Enabled = true, Exported = true, DirectBootAware = false)]
 [IntentFilter(new[]
 {
     Intent.ActionBootCompleted,
-    Intent.ActionLockedBootCompleted,
     "android.intent.action.QUICKBOOT_POWERON"
 })]
 public sealed class BootPersistenceReceiver : BroadcastReceiver
@@ -22,7 +21,6 @@ public sealed class BootPersistenceReceiver : BroadcastReceiver
 
         var action = intent?.Action;
         if (action != Intent.ActionBootCompleted
-            && action != Intent.ActionLockedBootCompleted
             && action != "android.intent.action.QUICKBOOT_POWERON")
         {
             return;
