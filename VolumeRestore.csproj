@@ -10,9 +10,9 @@
 	<Nullable>enable</Nullable>
 
 	<ApplicationTitle>Volume Restore</ApplicationTitle>
-	<ApplicationId>com.example.volumerestore</ApplicationId>
-	<ApplicationDisplayVersion>3.1</ApplicationDisplayVersion>
-	<ApplicationVersion>6</ApplicationVersion>
+	<ApplicationId>uk.co.dbak91.volumerestore</ApplicationId>
+	<ApplicationDisplayVersion>3.2</ApplicationDisplayVersion>
+	<ApplicationVersion>7</ApplicationVersion>
 
 	<SupportedOSPlatformVersion>24.0</SupportedOSPlatformVersion>
   </PropertyGroup>
@@ -24,8 +24,5 @@
   <ItemGroup>
 	<MauiIcon Include="Resources\AppIcon\appicon.png" />
   </ItemGroup>
-
-  <Import Project="release-signing\VolumeRestore.signing.props"
-		  Condition="Exists('release-signing\VolumeRestore.signing.props')" />
 
 </Project>

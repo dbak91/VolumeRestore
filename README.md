@@ -1,6 +1,12 @@
 # Volume Restore
 (See later for all solutions to this problem)
 
+- **Website:** [dbak91.co.uk/projects/volumerestore.html](https://dbak91.co.uk/projects/volumerestore.html)
+- **Android Package ID:** `uk.co.dbak91.volumerestore`
+- **Releases:** [GitHub Releases](https://github.com/dbak91/VolumeRestore/releases/latest) (signed under `dbak91.co.uk`, with SHA-256 checksums)
+
+> **Upgrading from v3.1 or earlier:** From v3.2 onward, Volume Restore uses the `uk.co.dbak91.volumerestore` package ID and a dedicated `dbak91.co.uk` release signing key. Please uninstall the previous `com.example.volumerestore` build before installing v3.2+.
+
 Volume Restore is a small .NET MAUI Android app that watches the media volume (`%VOLM` equivalent) and restores a configured level when a trigger level is reached.
 
 The purpose (and default setting) is to restore Google's auto lowering of detected headphone device from full(25) to low (6). This app when toggled will restore full volume within ~1second.
@@ -112,16 +118,17 @@ dotnet build VolumeRestore.csproj
 ## Publish
 
 ```powershell
-dotnet publish VolumeRestore.csproj -c Release -p:PublishProfile=FolderProfile
+.\scripts\Initialize-ReleaseSigning.ps1 # first release only
+.\scripts\Publish-Sideload.ps1
 ```
 
 The installable signed APK is written to:
 
 ```text
-bin\Release\net10.0-android36.0\publish\android-arm64\com.example.volumerestore-Signed.apk
+artifacts\android-arm64\VolumeRestore-Signed.apk
 ```
 
-Release signing is loaded from the local `release-signing` directory. That directory is excluded from Git and must never be committed. Back it up securely because Android updates must be signed with the same key.
+Release signing is loaded from the local `release-signing` directory (`volumerestore-release.p12` + DPAPI-encrypted `password.dpapi`). That directory is excluded from Git and must never be committed. Back it up securely because Android updates must be signed with the same key.
 
 ## Privacy
 
