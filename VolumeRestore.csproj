@@ -11,8 +11,8 @@
 
 	<ApplicationTitle>Volume Restore</ApplicationTitle>
 	<ApplicationId>uk.co.dbak91.volumerestore</ApplicationId>
-	<ApplicationDisplayVersion>3.2</ApplicationDisplayVersion>
-	<ApplicationVersion>7</ApplicationVersion>
+	<ApplicationDisplayVersion>3.3</ApplicationDisplayVersion>
+	<ApplicationVersion>8</ApplicationVersion>
 
 	<SupportedOSPlatformVersion>24.0</SupportedOSPlatformVersion>
   </PropertyGroup>
