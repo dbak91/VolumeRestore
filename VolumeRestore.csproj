@@ -11,14 +11,20 @@
 
 	<ApplicationTitle>Volume Restore</ApplicationTitle>
 	<ApplicationId>uk.co.dbak91.volumerestore</ApplicationId>
-	<ApplicationDisplayVersion>3.3</ApplicationDisplayVersion>
-	<ApplicationVersion>8</ApplicationVersion>
+	<ApplicationDisplayVersion>3.4</ApplicationDisplayVersion>
+	<ApplicationVersion>9</ApplicationVersion>
 
 	<SupportedOSPlatformVersion>24.0</SupportedOSPlatformVersion>
   </PropertyGroup>
 
   <ItemGroup>
 	<PackageReference Include="Microsoft.Maui.Controls" Version="10.0.20" />
+  </ItemGroup>
+
+  <ItemGroup>
+	<Compile Remove="EbaySellerBackfill\**" />
+	<None Remove="EbaySellerBackfill\**" />
+	<EmbeddedResource Remove="EbaySellerBackfill\**" />
   </ItemGroup>
 
   <ItemGroup>
